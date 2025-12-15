@@ -19,6 +19,7 @@ import numpy as np
 
 
 def max_index(X):
+    """Return the indices of the maximum value in a 2D numpy array."""
     if not isinstance(X, np.ndarray):
         raise ValueError("Input must be a numpy array")
 
@@ -32,6 +33,7 @@ def max_index(X):
 
 
 def wallis_product(n_terms):
+    """Approximate the value of pi using the Wallis product formula."""
     if n_terms == 0:
         return 2.0
     k = np.arange(1, n_terms + 1)
